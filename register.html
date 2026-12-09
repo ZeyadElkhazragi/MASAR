@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MASAR | Register</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Karla&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">MASAR</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About</a>
+      <a href="register.html">Register</a>
+      <a href="registry.html">Registry</a>
+      <a href="login.html">Login</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Register</h1>
+    <p>Fill in the form to join a MASAR course.</p>
+
+    <div class="form-box">
+      <form id="registerForm">
+        <label for="regName">Name</label>
+        <input type="text" id="regName">
+
+        <label for="regEmail">Email</label>
+        <input type="email" id="regEmail">
+
+        <label for="regPassword">Password</label>
+        <input type="password" id="regPassword">
+
+        <label for="regCourse">Course</label>
+        <select id="regCourse">
+          <option value="">Choose a course</option>
+          <option value="CS101">CS101</option>
+          <option value="WEB110">WEB110</option>
+          <option value="DB201">DB201</option>
+          <option value="NET210">NET210</option>
+          <option value="SEC301">SEC301</option>
+        </select>
+
+        <label>Gender</label>
+        <label for="regMale"><input type="radio" id="regMale" name="gender" value="Male">Male</label>
+        <label for="regFemale"><input type="radio" id="regFemale" name="gender" value="Female">Female</label>
+
+        <label for="regComments">Comments</label>
+        <textarea id="regComments" rows="4"></textarea>
+
+        <button type="submit">Register</button>
+      </form>
+      <p id="regMessage"></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 MASAR · LEARN · PRACTICE · GROW</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

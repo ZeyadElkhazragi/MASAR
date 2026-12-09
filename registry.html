@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MASAR | Registry</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Karla&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">MASAR</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About</a>
+      <a href="register.html">Register</a>
+      <a href="registry.html">Registry</a>
+      <a href="login.html">Login</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Registry</h1>
+    <p>All students registered on this browser.</p>
+    <p id="studentCount"></p>
+
+    <label for="sortSelect">Sort by course</label>
+    <select id="sortSelect">
+      <option value="">Registration order</option>
+      <option value="az">Course A to Z</option>
+      <option value="za">Course Z to A</option>
+    </select>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Course</th>
+          <th>Gender</th>
+          <th>Comments</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="registryBody"></tbody>
+    </table>
+    <p id="registryMessage"></p>
+  </main>
+
+  <footer>
+    <p>© 2026 MASAR · LEARN · PRACTICE · GROW</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
