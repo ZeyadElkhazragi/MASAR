@@ -41,3 +41,5 @@ Styles are in `css/style.css`, images in `images/`.
 ## Note
 
 This is a front-end practice project, not a real system: the data lives in the browser's `localStorage`, so it is per-browser and can be cleared at any time, and passwords are stored in plain text.
+
+The code was generated with Claude under my direction. I assembled it, tested it, studied it line by line, and defended it in the course.
